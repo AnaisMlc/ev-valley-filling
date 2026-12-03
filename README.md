@@ -12,7 +12,7 @@ Optimal scheduling of the charging of employees' electric vehicles (EVs) on a lo
 - The base load $B$ (all site consumption except EV charging) is known in advance. It is simulated over one weekday, from 00:00 to 23:50 in 10-minute steps, so $K = 144$ time slots of length $\Delta t = 1/6$ h.
 It is modelled as a 12 kW floor (servers, security, emergency lighting, ventilation) plus two Gaussian activity bumps of 130 kW at 9 a.m. and 120 kW at 3 p.m.:
 
-$\text{base\_load}(t) = a_1 \frac{\text{pdf}_1(t)}{\max(pdf_1)} + a_2 \frac{\text{pdf}_2(t)}{\max(pdf_2)} + \text{talon}$
+$\text{base\_load}(t) = {a_1} \frac{\text{pdf}_1(t)}{\max(pdf_1)} + {a_2} \frac{\text{pdf}_2(t)}{\max(pdf_2)} + \text{talon}$
 
 where $\mathrm{pdf}_1$ and $\mathrm{pdf}_2$ are normal probability density functions centred on the peak times.
 
